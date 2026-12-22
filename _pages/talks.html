@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Talks and presentations"
+title: "Presentations"
 permalink: /talks/
 author_profile: true
 ---
@@ -11,6 +11,18 @@ author_profile: true
 
 {% endif %}
 
+## Talks
+
 {% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+  {% if post.type != "Poster" %}
+    {% include archive-single-talk.html %}
+  {% endif %}
+{% endfor %}
+
+## Posters
+
+{% for post in site.talks reversed %}
+  {% if post.type == "Poster" %}
+    {% include archive-single-talk.html %}
+  {% endif %}
 {% endfor %}

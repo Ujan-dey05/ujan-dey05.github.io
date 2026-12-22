@@ -23,7 +23,6 @@ Mid-channel bars are sandy landforms that build up in the middle of a river wher
 
 I studied how potholes and plunge pools grow in the bedrock of the Kalikhola River, and what controls their growth, by measuring their shape in the field at Rampuria.
 
-Fieldwork
-======
+
 <!-- Add your fieldwork photos here, like this: -->
 <!-- ![Fieldwork on Kasthasali Char](/images/kasthasali-fieldwork.jpg) -->
