@@ -11,6 +11,14 @@ author_profile: true
 
 {% endif %}
 
+<h2>Posters</h2>
+
+{% for post in site.talks reversed %}
+  {% if post.type == "Poster" %}
+    {% include archive-single-talk.html %}
+  {% endif %}
+{% endfor %}
+
 <h2>Talks</h2>
 
 {% for post in site.talks reversed %}
@@ -19,10 +27,4 @@ author_profile: true
   {% endif %}
 {% endfor %}
 
-<h2>Posters</h2>
 
-{% for post in site.talks reversed %}
-  {% if post.type == "Poster" %}
-    {% include archive-single-talk.html %}
-  {% endif %}
-{% endfor %}
